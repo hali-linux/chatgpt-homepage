@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="클라우드 아키텍처와 보안, DevOps를 교육하고 실무에 연결하는 클라우드 전문가">
+<title>Cloud Expert | 클라우드 아키텍트 & 강사</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10243a;--text:#eef5ff;--muted:#a8b8cc;--blue:#56a8ff;--cyan:#63e0dc;--line:rgba(174,204,238,.15)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Noto Sans KR",Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.5px}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}
+.hero{padding:108px 0 92px;background:radial-gradient(ellipse at 80% 20%,rgba(40,119,203,.22),transparent 42%),radial-gradient(ellipse at 15% 80%,rgba(34,190,183,.10),transparent 35%)}
+.eyebrow{color:var(--cyan);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.15;letter-spacing:-2px;margin:18px 0 22px;max-width:850px}
+.gradient{background:linear-gradient(90deg,#fff,#76c5ff 55%,#65e3d7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:690px}.actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{padding:12px 20px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid var(--line);display:inline-block}.primary{background:linear-gradient(110deg,#3189e8,#35bfc0);color:#041322;border:0}.btn:hover{transform:translateY(-2px)}
+.hero-meta{display:flex;gap:34px;margin-top:64px;flex-wrap:wrap}.metric strong{display:block;font-size:23px}.metric small{color:var(--muted)}
+section{padding:82px 0}.section-head{margin-bottom:34px}.kicker{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px}.section-head h2{font-size:clamp(28px,4vw,40px);margin:8px 0}.section-head p{color:var(--muted);max-width:650px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel),#0a1727);border:1px solid var(--line);border-radius:16px;padding:25px;min-height:190px}.card .icon{font-size:25px}.card h3{margin:13px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:start}.aboutbox{padding:30px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.aboutbox p{color:var(--muted)}
+.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.tag{border:1px solid var(--line);background:rgba(86,168,255,.07);padding:7px 12px;border-radius:7px;color:#c9dcf4;font-size:13px}
+.skillgroup{margin-bottom:22px}.skillgroup h3{font-size:16px;margin:0 0 10px}.timeline{border-left:1px solid rgba(99,224,220,.35);padding-left:24px}.timeline article{position:relative;margin:0 0 25px}.timeline article:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--cyan);left:-29px;top:8px}.timeline h3{margin:0 0 5px}.timeline p{margin:0;color:var(--muted);font-size:14px}
+.cta{background:linear-gradient(120deg,#102c49,#0c3a48);border:1px solid rgba(99,224,220,.22);border-radius:20px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{font-size:30px;margin:0 0 8px}.cta p{color:#c0d3e4;margin:0}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.navlinks{gap:12px;font-size:12px}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.hero{padding:78px 0}.hero-meta{margin-top:42px}.cta{display:block}.cta .btn{margin-top:22px}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}nav{height:auto;min-height:66px;align-items:flex-start;padding:18px 0;gap:12px;flex-direction:column}.navlinks{width:100%;overflow:auto;white-space:nowrap;padding-bottom:4px}.grid{grid-template-columns:1fr}.hero-meta{gap:20px}.lead{font-size:16px}section{padding:62px 0}.cta{padding:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">CLOUD<span>EXPERT</span></a>
+<div class="navlinks"><a href="#about">소개</a><a href="#expertise">전문 분야</a><a href="#skills">기술 스택</a><a href="#education">교육 활동</a><a href="#contact">연락처</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Cloud Architecture · Security · DevOps</div>
+<h1>복잡한 클라우드를<br><span class="gradient">명확한 기술과 경험</span>으로 연결합니다.</h1>
+<p class="lead">클라우드 아키텍처부터 보안, 자동화, 컨테이너 플랫폼까지. 기술의 핵심을 이해하고 실무에서 활용할 수 있도록 돕는 클라우드 전문가입니다.</p>
+<div class="actions"><a class="btn primary" href="#contact">강의 및 협업 문의</a><a class="btn" href="#expertise">전문 분야 살펴보기</a></div>
+<div class="hero-meta">
+<div class="metric"><strong>Cloud</strong><small>Architecture & Infrastructure</small></div>
+<div class="metric"><strong>Security</strong><small>Design & Operations</small></div>
+<div class="metric"><strong>Education</strong><small>Practical Technology Training</small></div>
+</div>
+</div></section>
+<section id="about"><div class="wrap split">
+<div class="section-head"><div class="kicker">ABOUT</div><h2>기술을 이해하고,<br>현장에 적용합니다.</h2><p>클라우드 기술은 단순히 서비스를 사용하는 것을 넘어, 요구사항에 맞는 구조를 설계하고 안정적으로 운영하는 역량이 중요합니다.</p></div>
+<div class="aboutbox"><h3>Cloud Expert & Instructor</h3><p>다양한 클라우드 환경과 인프라 기술을 바탕으로 교육과 기술 실습을 진행합니다. 복잡한 개념을 단계적으로 설명하고, 실습을 통해 학습자가 직접 구현하고 문제를 해결하도록 돕습니다.</p><div class="tags"><span class="tag">실무 중심 교육</span><span class="tag">아키텍처 설계</span><span class="tag">문제 해결</span><span class="tag">기술 멘토링</span></div></div>
+</div></section>
+<section id="expertise" style="background:#091625"><div class="wrap">
+<div class="section-head"><div class="kicker">EXPERTISE</div><h2>전문 분야</h2><p>클라우드 인프라의 설계부터 보안, 배포와 운영까지 폭넓게 다룹니다.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">☁️</div><h3>Cloud Architecture</h3><p>AWS, Microsoft Azure, Google Cloud 기반 인프라 설계와 네트워크 구성, 고가용성 및 확장성 아키텍처</p></div>
+<div class="card"><div class="icon">🛡️</div><h3>Cloud Security</h3><p>IAM, 네트워크 보안, 암호화, 로깅·모니터링, 보안 거버넌스와 클라우드 보안 아키텍처</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>DevOps & Automation</h3><p>CI/CD, Terraform, CloudFormation, 자동화 기반 인프라 프로비저닝과 운영 효율화</p></div>
+<div class="card"><div class="icon">📦</div><h3>Container Platform</h3><p>Docker, Kubernetes, 컨테이너 네트워킹, 배포 전략과 클러스터 운영</p></div>
+<div class="card"><div class="icon">🧩</div><h3>Private Cloud</h3><p>OpenStack 기반 프라이빗 클라우드 구성, 컴퓨트·네트워크·스토리지 서비스 이해</p></div>
+<div class="card"><div class="icon">🎓</div><h3>Technical Education</h3><p>클라우드 기초부터 심화 실습까지, 학습 목표와 대상에 맞춘 교육 과정 및 기술 멘토링</p></div>
+</div></div></section>
+<section id="skills"><div class="wrap split">
+<div><div class="section-head"><div class="kicker">TECH STACK</div><h2>기술 스택</h2><p>교육과 프로젝트에서 활용하는 주요 기술과 플랫폼입니다.</p></div>
+<div class="skillgroup"><h3>Cloud Platform</h3><div class="tags"><span class="tag">AWS</span><span class="tag">Microsoft Azure</span><span class="tag">Google Cloud</span></div></div>
+<div class="skillgroup"><h3>Infrastructure & DevOps</h3><div class="tags"><span class="tag">Linux</span><span class="tag">Terraform</span><span class="tag">CloudFormation</span><span class="tag">Git</span><span class="tag">CI/CD</span></div></div>
+<div class="skillgroup"><h3>Container & Private Cloud</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Helm</span><span class="tag">OpenStack</span></div></div>
+<div class="skillgroup"><h3>Security & Operations</h3><div class="tags"><span class="tag">IAM</span><span class="tag">KMS</span><span class="tag">CloudTrail</span><span class="tag">CloudWatch</span><span class="tag">SIEM</span></div></div>
+</div>
+<div><div class="section-head"><div class="kicker">WHAT I DO</div><h2>함께 만드는 성장</h2></div><div class="timeline">
+<article><h3>기업·기관 맞춤형 교육</h3><p>조직의 기술 환경과 교육 목표에 맞춘 클라우드 및 인프라 교육</p></article>
+<article><h3>실습 중심 기술 과정</h3><p>AWS 인프라 구축, 보안 설정, 컨테이너 플랫폼 실습과 트러블슈팅</p></article>
+<article><h3>클라우드 직무 멘토링</h3><p>클라우드 직무 이해, 학습 로드맵, 기술 역량 개발 방향 안내</p></article>
+<article><h3>기술 콘텐츠 개발</h3><p>강의 자료, 실습 가이드, 아키텍처 설명 자료와 교육 커리큘럼 제작</p></article>
+</div></div>
+</div></section>
+<section id="education" style="background:#091625"><div class="wrap"><div class="section-head"><div class="kicker">EDUCATION</div><h2>교육과 멘토링</h2><p>어려운 기술을 쉽게 이해하고 직접 구현할 수 있도록 돕습니다.</p></div>
+<div class="grid">
+<div class="card"><h3>클라우드 입문</h3><p>클라우드 개념, 서비스 모델, 리전·가용 영역, 주요 서비스와 기본 아키텍처</p></div>
+<div class="card"><h3>클라우드 보안</h3><p>공동 책임 모델, IAM, 네트워크 보안, 데이터 보호, 탐지와 대응</p></div>
+<div class="card"><h3>클라우드 네이티브</h3><p>Docker와 Kubernetes, 컨테이너 배포, 서비스 운영 및 자동화</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="cta"><div><div class="kicker">LET'S CONNECT</div><h2>함께 배우고, 함께 성장합니다.</h2><p>강의, 교육 과정 개발, 기술 멘토링 및 협업 문의를 환영합니다.</p></div><a class="btn primary" href="mailto:your-email@example.com">이메일 문의하기 ↗</a></div><p style="color:var(--muted);font-size:13px;margin-top:14px">※ 배포 전 이메일 주소와 프로필 정보를 실제 정보로 변경해 주세요.</p></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 CLOUD EXPERT. All rights reserved.</span><span>Cloud Architecture · Security · DevOps · Education</span></div></footer>
+</body></html>
